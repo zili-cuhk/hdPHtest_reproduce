@@ -1,0 +1,46 @@
+\begin{table}[tbp]
+\centering
+\caption{Myelodysplastic syndromes. The table lists the covariates that are identified by at least one procedure, ordered by $|\tilde z_j|$. Carriers is the number of patients with a binary covariate equal to one. The statistics $z_j$ and $\tilde z_j$ are those of Steps~3 and~4b, and the column Est.\ gives the one-step estimate $z_j/(\sqrt n\hat\sigma_j)$ of the change of the log hazard ratio (HR) of the standardized covariate per standard deviation of $\log t$, with its standard error (SE). Wald is the Wald statistic of the interaction in the unpenalized model with all $2p$ coefficients. The marginal columns give the log HR in the univariate Cox model and the signed square root of its Grambsch--Therneau (GT) statistic, which is approximately standard normal if the PH assumption holds in this model. The columns PostLasso and Full give the $p$-values of the GT tests in the model selected by the lasso, where n.s.\ indicates that the covariate was not selected, and in the model with all covariates. In the last column, the letters L, B, D, M, P, F, and W indicate identification by DC-Liu, DC-BH, DC-DS, Marg-GT, PostLasso-GT, Full-GT, and Full-Wald, respectively.}
+\label{tab:S:mds}
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{lr rrrr rr rr l}
+\toprule
+& & \multicolumn{4}{c}{Joint} & \multicolumn{2}{c}{Marginal} & PostLasso & Full & Identified\\ \cmidrule(lr){3-6}\cmidrule(lr){7-8}
+Covariate & Carriers & $z_j$ & $\tilde z_j$ & Est.\ (SE) & Wald & log HR & GT & $p$ & $p$ & by\\
+\midrule
+Age & --- & $4.10$ & $4.34$ & $0.13$ (0.03) & $4.32$ & $0.27$ & $4.31$ & $<0.001$ & $<0.001$ & LBDMPFW\\
+Platelets (log) & --- & $3.05$ & $4.26$ & $0.10$ (0.03) & $2.58$ & $-0.34$ & $7.24$ & $<0.001$ & $<0.001$ & LBDMPF\\
+\emph{RUNX1}\,:\,\emph{U2AF1} & 35 & $3.64$ & $3.53$ & $0.17$ (0.05) & $3.54$ & $0.08$ & $3.31$ & n.s. & $<0.001$ & LBMFW\\
+Karyotype text missing & 158 & $-2.75$ & $-2.64$ & $-0.07$ (0.03) & $-3.15$ & $0.00$ & $-1.31$ & 0.008 & 0.010 & DW\\
+\emph{PHF6} & 87 & $2.27$ & $2.48$ & $0.13$ (0.06) & $2.58$ & $0.05$ & $2.52$ & n.s. & 0.007 & DM\\
+\emph{SF3B1}\,:\,\emph{TP53} single hit & 30 & $2.43$ & $2.39$ & $0.10$ (0.04) & $2.08$ & $0.01$ & $2.00$ & 0.093 & 0.108 & D\\
+\emph{ASXL1}\,:\,\emph{RUNX1} & 178 & $1.94$ & $2.16$ & $0.10$ (0.05) & $1.40$ & $0.19$ & $3.66$ & n.s. & 0.004 & MF\\
+\emph{JAK2} & 61 & $1.97$ & $2.13$ & $0.07$ (0.04) & $2.37$ & $0.03$ & $2.41$ & 0.031 & 0.014 & M\\
+\emph{ASXL1}\,:\,\emph{U2AF1} & 95 & $1.15$ & $2.12$ & $0.05$ (0.04) & $0.47$ & $0.07$ & $3.62$ & n.s. & 0.025 & M\\
+\emph{GATA2} & 31 & $2.49$ & $1.96$ & $0.08$ (0.03) & $2.33$ & $0.10$ & $0.91$ & 0.010 & 0.003 & F\\
+\emph{SF3B1}\,:\,\emph{TET2} & 234 & $1.71$ & $1.88$ & $0.08$ (0.05) & $1.57$ & $-0.09$ & $4.53$ & n.s. & 0.003 & MF\\
+\emph{BCOR}\,:\,\emph{STAG2} & 49 & $2.54$ & $1.79$ & $0.11$ (0.04) & $2.77$ & $0.13$ & $2.25$ & 0.118 & 0.069 & M\\
+\emph{ASXL1}\,:\,\emph{TET2} & 219 & $1.21$ & $1.55$ & $0.06$ (0.05) & $1.67$ & $0.13$ & $3.26$ & n.s. & 0.015 & M\\
+Secondary MDS & 216 & $-1.11$ & $-1.50$ & $-0.03$ (0.03) & $-0.75$ & $0.14$ & $-2.44$ & 0.125 & 0.147 & M\\
+\emph{EZH2} & 151 & $1.07$ & $1.40$ & $0.05$ (0.04) & $0.94$ & $0.14$ & $2.40$ & 0.014 & 0.019 & M\\
+\emph{DNMT3A}\,:\,\emph{SF3B1} & 159 & $0.88$ & $1.26$ & $0.04$ (0.04) & $0.09$ & $-0.06$ & $3.06$ & n.s. & 0.057 & M\\
+Neutrophils (log) & --- & $0.16$ & $1.18$ & $0.00$ (0.03) & $-0.08$ & $-0.23$ & $3.58$ & 0.051 & 0.056 & M\\
+\emph{ASXL1} & 640 & $0.08$ & $1.17$ & $0.00$ (0.05) & $-0.23$ & $0.22$ & $3.95$ & 0.012 & 0.020 & M\\
+Haemoglobin & --- & $0.47$ & $1.16$ & $0.02$ (0.03) & $-0.04$ & $-0.36$ & $3.84$ & 0.133 & 0.172 & M\\
+\emph{SF3B1} & 630 & $0.60$ & $1.13$ & $0.03$ (0.05) & $0.56$ & $-0.17$ & $4.94$ & n.s. & 0.003 & MF\\
+\emph{EZH2}\,:\,\emph{ZRSR2} & 30 & $0.53$ & $1.00$ & $0.02$ (0.04) & $1.04$ & $0.05$ & $2.57$ & n.s. & 0.173 & M\\
+\emph{EZH2}\,:\,\emph{RUNX1} & 54 & $0.69$ & $0.93$ & $0.03$ (0.05) & $0.73$ & $0.13$ & $2.83$ & n.s. & 0.063 & M\\
+\emph{TET2} & 785 & $-0.38$ & $0.69$ & $-0.02$ (0.05) & $-0.59$ & $-0.07$ & $3.85$ & 0.049 & 0.045 & M\\
+\emph{RUNX1} & 314 & $-0.14$ & $0.67$ & $-0.01$ (0.06) & $0.16$ & $0.24$ & $2.95$ & 0.017 & 0.009 & M\\
+\emph{TP53} multi-hit & 202 & $-0.24$ & $-0.65$ & $-0.01$ (0.04) & $-0.68$ & $0.44$ & $-2.94$ & 0.122 & 0.060 & M\\
+\emph{EZH2}\,:\,\emph{TET2} & 70 & $0.35$ & $0.64$ & $0.02$ (0.04) & $0.00$ & $0.13$ & $2.95$ & 0.041 & 0.048 & M\\
+\emph{RUNX1}\,:\,\emph{STAG2} & 93 & $0.30$ & $0.56$ & $0.01$ (0.05) & $-1.25$ & $0.16$ & $2.60$ & n.s. & 0.134 & M\\
+\emph{ASXL1}\,:\,\emph{EZH2} & 101 & $0.03$ & $0.53$ & $0.00$ (0.05) & $-0.84$ & $0.13$ & $2.58$ & n.s. & 0.067 & M\\
+\emph{U2AF1} & 220 & $-0.45$ & $0.29$ & $-0.02$ (0.04) & $-0.34$ & $0.13$ & $2.82$ & 0.135 & 0.091 & M\\
+Complex karyotype & 246 & $-0.01$ & $-0.29$ & $0.00$ (0.05) & $0.34$ & $0.45$ & $-2.96$ & 0.110 & 0.092 & M\\
+Marrow blasts & --- & $0.68$ & $0.20$ & $0.02$ (0.03) & $0.33$ & $0.38$ & $-3.09$ & 0.600 & 0.811 & M\\
+Monosomy 7 & 136 & $0.43$ & $0.03$ & $0.01$ (0.03) & $0.47$ & $0.25$ & $-2.35$ & 0.402 & 0.392 & M\\
+\bottomrule
+\end{tabular}
+\end{table}

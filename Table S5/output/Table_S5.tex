@@ -1,0 +1,42 @@
+\begin{table}[tbp]
+\centering
+\caption{Identification procedures without the gate of Step~4b at the target FDR $q=0.1$. The table gives the FDR and the probability of at least one discovery, denoted by P(any). The gated versions are given in Tables~\ref{M-tab:t1ident} and~\ref{M-tab:t1ident2} in the main paper and in Tables~\ref{tab:t1identhigh} and~\ref{tab:t1identp1000}.}
+\label{tab:t1nogate}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{ll cccc cccc cccc}
+\toprule
+& & \multicolumn{4}{c}{$p=200$, lighter censoring} & \multicolumn{4}{c}{$p=200$, heavier censoring} & \multicolumn{4}{c}{$p=1000$}\\ \cmidrule(lr){3-6}\cmidrule(lr){7-10}\cmidrule(lr){11-14}
+& & \multicolumn{2}{c}{$n=400$} & \multicolumn{2}{c}{$n=800$} & \multicolumn{2}{c}{$n=400$} & \multicolumn{2}{c}{$n=800$} & \multicolumn{2}{c}{$n=400$} & \multicolumn{2}{c}{$n=800$}\\ \cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}\cmidrule(lr){11-12}\cmidrule(lr){13-14}
+Scenario & Method & FDR & P(any) & FDR & P(any) & FDR & P(any) & FDR & P(any) & FDR & P(any) & FDR & P(any)\\
+\midrule
+S0 (null) & DC-BH & 0.041 & 0.041 & 0.045 & 0.045 & 0.070 & 0.070 & 0.040 & 0.040 & 0.045 & 0.045 & 0.030 & 0.030\\
+ & DC-Liu & 0.104 & 0.104 & 0.084 & 0.084 & 0.142 & 0.142 & 0.108 & 0.108 & 0.081 & 0.081 & 0.059 & 0.059\\
+ & DC-DS & 0.521 & 0.521 & 0.475 & 0.475 & 0.508 & 0.508 & 0.550 & 0.550 & 0.495 & 0.495 & 0.496 & 0.496\\
+\addlinespace
+S1 & DC-BH & 0.056 & 1.000 & 0.046 & 1.000 & 0.083 & 0.996 & 0.054 & 1.000 & 0.045 & 0.998 & 0.021 & 1.000\\
+ & DC-Liu & 0.025 & 1.000 & 0.018 & 1.000 & 0.060 & 0.998 & 0.030 & 1.000 & 0.025 & 1.000 & 0.007 & 1.000\\
+ & DC-DS & 0.185 & 0.996 & 0.180 & 1.000 & 0.221 & 0.960 & 0.170 & 1.000 & 0.208 & 0.980 & 0.175 & 1.000\\
+\addlinespace
+S2 ($\rho=0.8$) & DC-BH & 0.107 & 0.998 & 0.059 & 1.000 & 0.179 & 0.996 & 0.113 & 1.000 & --- & --- & --- & ---\\
+ & DC-Liu & 0.089 & 1.000 & 0.041 & 1.000 & 0.155 & 0.998 & 0.077 & 1.000 & --- & --- & --- & ---\\
+ & DC-DS & 0.214 & 0.968 & 0.184 & 0.998 & 0.266 & 0.884 & 0.207 & 0.994 & --- & --- & --- & ---\\
+\addlinespace
+S3 (dense) & DC-BH & 0.079 & 0.408 & 0.053 & 0.752 & 0.119 & 0.364 & 0.091 & 0.516 & --- & --- & --- & ---\\
+ & DC-Liu & 0.129 & 0.582 & 0.056 & 0.854 & 0.172 & 0.488 & 0.124 & 0.676 & --- & --- & --- & ---\\
+ & DC-DS & 0.276 & 0.750 & 0.160 & 0.880 & 0.305 & 0.674 & 0.241 & 0.784 & --- & --- & --- & ---\\
+\addlinespace
+S4 (step) & DC-BH & 0.098 & 0.814 & 0.060 & 1.000 & 0.124 & 0.496 & 0.102 & 0.874 & --- & --- & --- & ---\\
+ & DC-Liu & 0.110 & 0.892 & 0.036 & 1.000 & 0.167 & 0.612 & 0.096 & 0.922 & --- & --- & --- & ---\\
+ & DC-DS & 0.342 & 0.816 & 0.194 & 0.986 & 0.426 & 0.692 & 0.311 & 0.832 & --- & --- & --- & ---\\
+\addlinespace
+S5 (blind spot) & DC-BH & 0.062 & 1.000 & 0.047 & 1.000 & 0.078 & 0.998 & 0.064 & 1.000 & 0.044 & 1.000 & 0.026 & 1.000\\
+ & DC-Liu & 0.031 & 1.000 & 0.023 & 1.000 & 0.049 & 1.000 & 0.031 & 1.000 & 0.028 & 1.000 & 0.010 & 1.000\\
+ & DC-DS & 0.184 & 0.996 & 0.168 & 1.000 & 0.208 & 0.992 & 0.192 & 1.000 & 0.199 & 0.996 & 0.188 & 1.000\\
+\addlinespace
+S6 (module) & DC-BH & 0.031 & 0.031 & 0.015 & 0.015 & 0.022 & 0.022 & 0.019 & 0.019 & 0.006 & 0.006 & 0.010 & 0.010\\
+ & DC-Liu & 0.067 & 0.067 & 0.039 & 0.039 & 0.072 & 0.072 & 0.048 & 0.048 & 0.025 & 0.025 & 0.017 & 0.017\\
+ & DC-DS & 0.503 & 0.503 & 0.497 & 0.497 & 0.475 & 0.475 & 0.515 & 0.515 & 0.498 & 0.498 & 0.510 & 0.510\\
+\bottomrule
+\end{tabular}
+\end{table}

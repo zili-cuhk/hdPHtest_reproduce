@@ -1,0 +1,26 @@
+\begin{table}[tbp]
+\centering
+\caption{Results for the three cohorts. The table reports the $p$-values of the global tests and the number of covariates that are identified as non-proportional. MDS denotes myelodysplastic syndromes, AML denotes acute myeloid leukaemia, and METABRIC denotes the breast cancer cohort with gene expression data. Deaths are from all causes for MDS and AML and from breast cancer for METABRIC. $^\dagger$Of the covariates selected by the lasso. $^\ddagger$Wald tests in the unpenalized model with all $2p$ coefficients. A dash indicates that the procedure is not feasible or, for DL-Wald, that it was not computed because of the computing time.}
+\label{tab:t1data}
+\small
+\begin{tabular}{l ccc}
+\toprule
+ & MDS & AML & METABRIC\\
+\midrule
+Patients & 2557 & 1540 & 1792\\
+Deaths & 1226 & 904 & 597\\
+Covariates & 114 & 85 & 1005\\
+Max test, $p$-value & 0.030 & 0.200 & 0.195\\
+Sum test, $p$-value & $2.3\times10^{-4}$ & 0.048 & 1.000\\
+\addlinespace \multicolumn{4}{l}{\emph{Number of covariates identified ($q=0.1$)}}\\
+DC-Liu & 3 & 0 & 0\\
+DC-BH & 3 & 0 & 0\\
+DC-DS & 5 & 0 & 0\\
+Marg-GT & 29 & 6 & 622\\
+PostLasso-GT$^\dagger$ & 2 of 44 & 4 of 60 & 44 of 70\\
+Full-GT & 7 & 3 & ---\\
+Full-Wald$^\ddagger$ & 3 & 4 & ---\\
+DL-Wald & 2 & 2 & ---\\
+\bottomrule
+\end{tabular}
+\end{table}

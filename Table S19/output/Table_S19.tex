@@ -1,0 +1,35 @@
+\begin{table}[tbp]
+\centering
+\caption{Sensitivity analyses. The table gives the number of patients $n$, the number of deaths $D$, the number of covariates $p$, the $p$-values of the global tests, and the covariates selected by the threshold of Step~4b. KM denotes the Kaplan--Meier estimator of the survival function. $^*$The max test does not reject at level 0.05, so that no covariate is identified with the gate.}
+\label{tab:S:sens}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l rrr rr >{\raggedright\arraybackslash}p{5.6cm}}
+\toprule
+Analysis & $n$ & $D$ & $p$ & Max & Sum & Selected\\
+\midrule
+\multicolumn{7}{l}{\emph{Myelodysplastic syndromes}}\\
+Main analysis & 2557 & 1226 & 114 & 0.030 & $2.3\times10^{-4}$ & age, platelets, \emph{RUNX1}\,:\,\emph{U2AF1}\\
+$\lambda$ multiplied by 0.66 & 2557 & 1226 & 114 & 0.002 & $1.1\times10^{-4}$ & age, platelets, \emph{RUNX1}\,:\,\emph{U2AF1}\\
+$\lambda$ multiplied by 1.5 & 2557 & 1226 & 114 & 0.096 & $7.7\times10^{-6}$ & age, platelets, \emph{RUNX1}\,:\,\emph{U2AF1}$^*$\\
+$g(t)=1-{}$KM at $t$ & 2557 & 1226 & 114 & $<0.001$ & $8.0\times10^{-8}$ & age, platelets, \emph{RUNX1}\,:\,\emph{U2AF1}\\
+$g(t)=$ rank of $t$ & 2557 & 1226 & 114 & $<0.001$ & $1.1\times10^{-6}$ & age, platelets, \emph{RUNX1}\,:\,\emph{U2AF1}\\
+$g(t)=t$ & 2557 & 1226 & 114 & $<0.001$ & $1.8\times10^{-10}$ & age, platelets, \emph{RUNX1}\,:\,\emph{U2AF1}\\
+Follow-up over 30 days only & 2476 & 1200 & 109 & 0.002 & $1.8\times10^{-4}$ & age, platelets, \emph{RUNX1}\,:\,\emph{U2AF1}\\
+Without products & 2557 & 1226 & 63 & 0.023 & $9.0\times10^{-6}$ & age, platelets, \emph{PHF6}\\
+Without CMML, MDS/MPN & 2230 & 1083 & 96 & 0.052 & 0.054 & age, platelets, \emph{RUNX1}\,:\,\emph{U2AF1}$^*$\\
+Karyotype text available & 2399 & 1138 & 106 & 0.089 & 0.002 & age, platelets, \emph{RUNX1}\,:\,\emph{U2AF1}$^*$\\
+\addlinespace \multicolumn{7}{l}{\emph{Acute myeloid leukaemia}}\\
+Main analysis & 1540 & 904 & 85 & 0.200 & 0.048 & LDH, t(15;17)$^*$\\
+$\lambda$ multiplied by 0.66 & 1540 & 904 & 85 & 0.004 & $7.3\times10^{-4}$ & LDH, 17p abnormality, t(15;17)\\
+$\lambda$ multiplied by 1.5 & 1540 & 904 & 85 & 0.250 & 0.027 & LDH, t(15;17)$^*$\\
+$g(t)=1-{}$KM at $t$ & 1540 & 904 & 85 & 0.029 & 0.018 & LDH, t(15;17)\\
+$g(t)=$ rank of $t$ & 1540 & 904 & 85 & 0.031 & 0.021 & LDH, t(15;17)\\
+$g(t)=t$ & 1540 & 904 & 85 & 0.037 & 0.001 & LDH, male sex\\
+Follow-up over 30 days only & 1468 & 833 & 85 & 0.692 & 0.476 & none\\
+Without products & 1540 & 904 & 65 & 0.127 & 0.010 & LDH, t(15;17)$^*$\\
+Without t(15;17) & 1475 & 887 & 84 & 0.183 & 0.092 & LDH$^*$\\
+Complete cases & 914 & 500 & 60 & 0.165 & 0.111 & none\\
+\bottomrule
+\end{tabular}
+\end{table}

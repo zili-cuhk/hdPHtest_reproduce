@@ -1,0 +1,24 @@
+\begin{table}[tbp]
+\centering
+\caption{Covariate-dependent censoring and many violations, with $p=200$. The numbers of data sets are 1000 for S0 and S6 and 500 for S1 and S5 with covariate-dependent censoring, and 200 for the designs with many violations. The table gives the rejection rates of the max test and the sum test at level 0.05 and the FDR and power, at the target FDR $q=0.1$, of DC-Liu with the statistics $z_j$ of Step~3, of DC-Liu, and of DC-BH, all with the gate.}
+\label{tab:t1further}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lr cc cc cc cc}
+\toprule
+& & & & \multicolumn{2}{c}{DC-Liu, $z_j$} & \multicolumn{2}{c}{DC-Liu, $\tilde z_j$} & \multicolumn{2}{c}{DC-BH, $\tilde z_j$}\\ \cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}
+Scenario & $n$ & DC-max & DC-sum & FDR & Power & FDR & Power & FDR & Power\\
+\midrule
+\multicolumn{10}{l}{\textit{Censoring rate $0.25\exp(0.5X_1+0.5X_{10})$}}\\
+S0 & 400 & 0.052 & 0.044 & 0.052 & --- & 0.024 & --- & 0.017 & ---\\
+S6 & 400 & 0.034 & 0.018 & 0.034 & --- & 0.016 & --- & 0.012 & ---\\
+S1 & 400 & 0.984 & 0.958 & 0.072 & 0.836 & 0.034 & 0.917 & 0.058 & 0.934\\
+S5 & 400 & 0.998 & 0.984 & 0.065 & 0.895 & 0.032 & 0.945 & 0.060 & 0.962\\
+\addlinespace
+\multicolumn{10}{l}{\textit{24 non-PH covariates, $\gamma_j=\pm0.4$}}\\
+$\rho=0.5$ & 800 & 1.000 & 1.000 & 0.092 & 0.998 & 0.035 & 0.995 & 0.035 & 0.995\\
+ & 1600 & 1.000 & 1.000 & 0.084 & 1.000 & 0.027 & 1.000 & 0.027 & 1.000\\
+ & 3200 & 1.000 & 1.000 & 0.083 & 1.000 & 0.030 & 1.000 & 0.030 & 1.000\\
+\bottomrule
+\end{tabular}
+\end{table}

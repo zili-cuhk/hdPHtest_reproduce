@@ -1,0 +1,22 @@
+\begin{table}[tbp]
+\centering
+\caption{Acute myeloid leukaemia. The table lists the covariates that are identified by at least one procedure, ordered by $|\tilde z_j|$. LDH denotes lactate dehydrogenase, and the columns are the same as in Table~\ref{tab:S:mds}. The max test did not reject, so that DC-Liu, DC-BH, and DC-DS identified no covariate.}
+\label{tab:S:aml}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{lr rrrr rr rr l}
+\toprule
+& & \multicolumn{4}{c}{Joint} & \multicolumn{2}{c}{Marginal} & PostLasso & Full & Identified\\ \cmidrule(lr){3-6}\cmidrule(lr){7-8}
+Covariate & Carriers & $z_j$ & $\tilde z_j$ & Est.\ (SE) & Wald & log HR & GT & $p$ & $p$ & by\\
+\midrule
+t(15;17) & 65 & $-2.88$ & $-4.02$ & $-0.10$ (0.04) & $-5.01$ & $-0.21$ & $-4.61$ & $<0.001$ & $<0.001$ & MPFW\\
+LDH (log) & --- & $-3.13$ & $-3.48$ & $-0.13$ (0.04) & $-3.47$ & $0.12$ & $-3.91$ & $<0.001$ & $<0.001$ & MPFW\\
+t(v;11) & 37 & $1.78$ & $2.50$ & $0.08$ (0.05) & $1.91$ & $0.07$ & $2.71$ & 0.050 & 0.051 & M\\
+17p abnormality & 74 & $2.83$ & $2.38$ & $0.10$ (0.04) & $3.68$ & $0.26$ & $1.68$ & 0.005 & 0.003 & PFW\\
+\emph{BCOR} & 35 & $-2.28$ & $-2.20$ & $-0.06$ (0.03) & $-3.01$ & $0.01$ & $-2.18$ & n.s. & 0.017 & W\\
+Performance status & --- & $-1.92$ & $-2.09$ & $-0.06$ (0.03) & $-1.65$ & $0.17$ & $-2.94$ & 0.091 & 0.110 & M\\
+Platelets (log) & --- & $1.27$ & $2.08$ & $0.05$ (0.04) & $1.06$ & $0.00$ & $3.48$ & 0.006 & 0.006 & MP\\
+White blood cells (log) & --- & $-0.58$ & $-1.03$ & $-0.03$ (0.05) & $-0.57$ & $0.12$ & $-2.75$ & 0.014 & 0.015 & M\\
+\bottomrule
+\end{tabular}
+\end{table}

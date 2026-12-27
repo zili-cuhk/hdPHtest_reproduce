@@ -1,0 +1,40 @@
+\begin{table}[tbp]
+\centering
+\caption{Simulated data sets with the covariates of the two cohorts. In the columns under PH, all covariates have proportional hazards. In the column Time-varying, age, the platelet count, and the co-mutation of \emph{RUNX1} and \emph{U2AF1} have time-varying effects of the size estimated in the cohort. Under PH, the FDR equals the probability of at least one discovery. Full-Wald consists of Wald tests of the interactions in the unpenalized model with all $2p$ coefficients, followed by the Benjamini--Hochberg procedure. $^\dagger$Test of all interactions in this model.}
+\label{tab:S:datacalib}
+\small
+\begin{tabular}{l ccc}
+\toprule
+& \multicolumn{2}{c}{PH} & Time-varying\\ \cmidrule(lr){2-3}\cmidrule(lr){4-4}
+ & MDS & AML & MDS\\
+Number of data sets & 500 & 500 & 200\\
+\midrule
+\multicolumn{4}{l}{\emph{Global tests, rejection rate}}\\
+\quad Max test & 0.026 & 0.042 & 0.970\\
+\quad Sum test & 0.036 & 0.032 & 0.910\\
+\quad Likelihood ratio test$^\dagger$ & 0.264 & 0.142 & 0.995\\
+\addlinespace \multicolumn{4}{l}{\emph{At least one false discovery}}\\
+\quad DC-Liu & 0.022 & 0.038 & 0.175\\
+\quad DC-BH & 0.014 & 0.028 & 0.240\\
+\quad Marg-GT & 0.830 & 0.258 & 1.000\\
+\quad Full-GT & 0.126 & 0.132 & 0.590\\
+\quad Full-Wald & 0.204 & 0.158 & 0.535\\
+\addlinespace \multicolumn{4}{l}{\emph{Number of discoveries}}\\
+\quad DC-Liu & 0.02 & 0.05 & 2.81\\
+\quad Marg-GT & 4.14 & 0.44 & 14.61\\
+\quad Full-GT & 0.19 & 0.18 & 4.20\\
+\quad Full-Wald & 0.37 & 0.24 & 3.35\\
+\addlinespace \multicolumn{4}{l}{\emph{FDR}}\\
+\quad DC-Liu & --- & --- & 0.050\\
+\quad DC-BH & --- & --- & 0.073\\
+\quad Marg-GT & --- & --- & 0.782\\
+\quad Full-GT & --- & --- & 0.241\\
+\quad Full-Wald & --- & --- & 0.227\\
+\addlinespace \multicolumn{4}{l}{\emph{Power}}\\
+\quad DC-Liu & --- & --- & 0.877\\
+\quad DC-BH & --- & --- & 0.882\\
+\quad Full-GT & --- & --- & 0.908\\
+\quad Full-Wald & --- & --- & 0.730\\
+\bottomrule
+\end{tabular}
+\end{table}

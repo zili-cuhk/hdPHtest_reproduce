@@ -1,0 +1,37 @@
+\begin{table}[tbp]
+\centering
+\caption{Identification of non-PH covariates at the target FDR $q=0.1$ with $p=200$ and the lighter censoring under strong correlation (S2), many weak violations (S3), and a misspecified time function (S4). The notation is the same as in Table~\ref{tab:t1ident}.}
+\label{tab:t1ident2}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{ll cccc cccc}
+\toprule
+& & \multicolumn{4}{c}{$n=400$} & \multicolumn{4}{c}{$n=800$}\\ \cmidrule(lr){3-6}\cmidrule(lr){7-10}
+Scenario & Method & FDR & Power & Prog. & Cross. & FDR & Power & Prog. & Cross.\\
+\midrule
+S2 ($\rho=0.8$) & DC-BH & 0.088 & 0.777 & 0.788 & 0.766 & 0.059 & 0.985 & 0.984 & 0.985\\
+ & DC-Liu & 0.072 & 0.745 & 0.754 & 0.735 & 0.040 & 0.975 & 0.975 & 0.974\\
+ & DC-DS & 0.186 & 0.592 & 0.609 & 0.575 & 0.184 & 0.912 & 0.909 & 0.916\\
+ & Marg-GT & 0.806 & 1.000 & 1.000 & 1.000 & 0.822 & 1.000 & 1.000 & 1.000\\
+ & PostLasso-GT & 0.725 & 0.433 & 0.062 & 0.805 & 0.714 & 0.669 & 0.362 & 0.977\\
+ & Full-GT & 0.867 & 0.960 & 0.982 & 0.938 & 0.837 & 1.000 & 1.000 & 1.000\\
+ & DL-Wald$^\dagger$ & 0.109 & 0.856 & 0.858 & 0.855 & 0.097 & 0.996 & 1.000 & 0.993\\
+\addlinespace
+S3 (dense) & DC-BH & 0.038 & 0.008 & --- & --- & 0.038 & 0.045 & --- & ---\\
+ & DC-Liu & 0.053 & 0.008 & --- & --- & 0.031 & 0.033 & --- & ---\\
+ & DC-DS & 0.077 & 0.011 & --- & --- & 0.090 & 0.057 & --- & ---\\
+ & Marg-GT & 0.259 & 0.047 & --- & --- & 0.374 & 0.235 & --- & ---\\
+ & PostLasso-GT & 0.242 & 0.019 & --- & --- & 0.274 & 0.088 & --- & ---\\
+ & Full-GT & 0.670 & 0.144 & --- & --- & 0.486 & 0.220 & --- & ---\\
+ & DL-Wald$^\dagger$ & 0.049 & 0.007 & --- & --- & 0.072 & 0.059 & --- & ---\\
+\addlinespace
+S4 (step) & DC-BH & 0.062 & 0.296 & 0.210 & 0.382 & 0.060 & 0.844 & 0.758 & 0.930\\
+ & DC-Liu & 0.058 & 0.286 & 0.203 & 0.370 & 0.036 & 0.820 & 0.721 & 0.918\\
+ & DC-DS & 0.184 & 0.216 & 0.130 & 0.302 & 0.189 & 0.728 & 0.633 & 0.823\\
+ & Marg-GT & 0.428 & 0.601 & 0.495 & 0.707 & 0.611 & 0.950 & 0.914 & 0.986\\
+ & PostLasso-GT & 0.290 & 0.535 & 0.615 & 0.456 & 0.428 & 0.949 & 0.979 & 0.919\\
+ & Full-GT & 0.780 & 0.439 & 0.528 & 0.349 & 0.490 & 0.875 & 0.906 & 0.845\\
+ & DL-Wald$^\dagger$ & 0.038 & 0.266 & 0.165 & 0.367 & 0.038 & 0.858 & 0.780 & 0.935\\
+\bottomrule
+\end{tabular}
+\end{table}

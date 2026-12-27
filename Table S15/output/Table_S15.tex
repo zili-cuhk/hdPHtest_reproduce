@@ -1,0 +1,15 @@
+\begin{table}[tbp]
+\centering
+\caption{Rejection rates of per-covariate PH tests at the unadjusted level 0.05 when the joint model satisfies the PH assumption, with $p=50$ independent covariates, ten of which are prognostic with $\beta_j=\pm0.7$. The marginal test is the Grambsch--Therneau test in the univariate Cox model, and the joint test is the decorrelated test that rejects if $|z_j|>1.96$. Rep.\ is the number of replications.}
+\label{tab:t1marg}
+\small
+\begin{tabular}{rrr cc cc}
+\toprule
+& & & \multicolumn{2}{c}{Marginal} & \multicolumn{2}{c}{Joint (decorrelated)}\\ \cmidrule(lr){4-5}\cmidrule(lr){6-7}
+$n$ & Rep.\ & Events & prognostic & non-prognostic & prognostic & non-prognostic\\
+\midrule
+1000 & 200 & 682 & 0.702 & 0.056 & 0.051 & 0.053\\
+2000 & 200 & 1363 & 0.935 & 0.055 & 0.051 & 0.050\\
+\bottomrule
+\end{tabular}
+\end{table}

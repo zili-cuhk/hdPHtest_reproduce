@@ -1,0 +1,33 @@
+\begin{table}[tbp]
+\centering
+\caption{Further designs that were not used for the choice of the tuning parameters of Step~4b, with $p=200$, correlations $\rho^{|j-l|}$ between covariates $j$ and $l$, the main effects of S1, the lighter censoring, and 200 data sets each. The table gives the rejection rate of the max test and the FDR and power, at the target FDR $q=0.1$, of DC-Liu with the statistics $z_j$ of Step~3, of DC-Liu, and of DC-BH. The stronger and weaker effects are those of covariates 1, 5, 10, and 15. In the designs with twelve non-PH covariates, $\gamma_j=0.5$ for covariates 1, 5, 10, 15, 40, 45, 50, 55, 100, 105, 110, and 115. In the designs with adjacent non-PH covariates, $\gamma_{10}=\gamma_{50}=\gamma_{51}=0.5$ and $\gamma_{11}=-0.5$. The Monte Carlo standard error of the FDR of DC-Liu is at most 0.011.}
+\label{tab:t1idother}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l@{\hspace{18pt}}rr c cc cc cc}
+\toprule
+& & & & \multicolumn{2}{c}{DC-Liu, $z_j$} & \multicolumn{2}{c}{DC-Liu, $\tilde z_j$} & \multicolumn{2}{c}{DC-BH, $\tilde z_j$}\\ \cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}
+Design & $\rho$ & $n$ & DC-max & FDR & Power & FDR & Power & FDR & Power\\
+\midrule
+Stronger effects, $\gamma_j=1$ & 0.5 & 400 & 1.000 & 0.099 & 1.000 & 0.017 & 1.000 & 0.031 & 1.000\\
+ & 0.5 & 800 & 1.000 & 0.120 & 1.000 & 0.017 & 1.000 & 0.041 & 1.000\\
+ & 0.8 & 400 & 1.000 & 0.071 & 0.999 & 0.052 & 1.000 & 0.086 & 1.000\\
+ & 0.8 & 800 & 1.000 & 0.118 & 1.000 & 0.048 & 1.000 & 0.080 & 1.000\\
+\addlinespace
+Weaker effects, $\gamma_j=0.3$ & 0.5 & 400 & 0.600 & 0.084 & 0.265 & 0.039 & 0.296 & 0.043 & 0.301\\
+ & 0.5 & 800 & 0.990 & 0.056 & 0.807 & 0.026 & 0.826 & 0.059 & 0.856\\
+ & 0.8 & 400 & 0.290 & 0.053 & 0.075 & 0.037 & 0.114 & 0.037 & 0.114\\
+ & 0.8 & 800 & 0.600 & 0.045 & 0.233 & 0.042 & 0.370 & 0.044 & 0.386\\
+\addlinespace
+Twelve non-PH covariates & 0.5 & 400 & 1.000 & 0.054 & 0.848 & 0.010 & 0.793 & 0.036 & 0.902\\
+ & 0.5 & 800 & 1.000 & 0.137 & 0.999 & 0.005 & 0.999 & 0.025 & 1.000\\
+ & 0.8 & 400 & 1.000 & 0.072 & 0.500 & 0.079 & 0.464 & 0.113 & 0.593\\
+ & 0.8 & 800 & 1.000 & 0.121 & 0.908 & 0.029 & 0.898 & 0.058 & 0.951\\
+\addlinespace
+Adjacent non-PH covariates & 0.5 & 400 & 0.990 & 0.046 & 0.901 & 0.018 & 0.873 & 0.034 & 0.891\\
+ & 0.5 & 800 & 1.000 & 0.062 & 1.000 & 0.015 & 1.000 & 0.034 & 1.000\\
+ & 0.8 & 400 & 0.840 & 0.050 & 0.306 & 0.025 & 0.381 & 0.026 & 0.381\\
+ & 0.8 & 800 & 1.000 & 0.031 & 0.754 & 0.014 & 0.669 & 0.016 & 0.696\\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,9 @@
+data/
+results_new/
+output_new/
+*.o
+*.so
+*.dll
+__pycache__/
+.DS_Store
+.Rhistory

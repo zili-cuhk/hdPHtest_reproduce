@@ -1,0 +1,37 @@
+\begin{table}[tbp]
+\centering
+\caption{Identification of non-PH covariates at the target FDR $q=0.1$ with $p=1000$ and the lighter censoring. The notation is the same as in Table~\ref{M-tab:t1ident} in the main paper. Full-GT was not computed for $p=1000$.}
+\label{tab:t1identp1000}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{ll cccc cccc}
+\toprule
+& & \multicolumn{4}{c}{$n=400$} & \multicolumn{4}{c}{$n=800$}\\ \cmidrule(lr){3-6}\cmidrule(lr){7-10}
+Scenario & Method & FDR & Power & Prog. & Cross. & FDR & Power & Prog. & Cross.\\
+\midrule
+S0 (null) & DC-BH & 0.013 & --- & --- & --- & 0.010 & --- & --- & ---\\
+ & DC-Liu & 0.017 & --- & --- & --- & 0.017 & --- & --- & ---\\
+ & DC-DS & 0.038 & --- & --- & --- & 0.039 & --- & --- & ---\\
+ & Marg-GT & 0.091 & --- & --- & --- & 0.106 & --- & --- & ---\\
+ & PostLasso-GT & 0.250 & --- & --- & --- & 0.192 & --- & --- & ---\\
+\addlinespace
+S1 & DC-BH & 0.041 & 0.834 & 0.796 & 0.871 & 0.021 & 1.000 & 1.000 & 1.000\\
+ & DC-Liu & 0.021 & 0.812 & 0.771 & 0.854 & 0.007 & 1.000 & 1.000 & 1.000\\
+ & DC-DS & 0.196 & 0.625 & 0.546 & 0.705 & 0.175 & 0.988 & 0.982 & 0.993\\
+ & Marg-GT & 0.482 & 0.949 & 0.928 & 0.970 & 0.683 & 1.000 & 1.000 & 1.000\\
+ & PostLasso-GT & 0.495 & 0.445 & 0.280 & 0.609 & 0.524 & 0.928 & 0.868 & 0.989\\
+\addlinespace
+S5 (blind spot) & DC-BH & 0.042 & 0.891 & 0.813 & 0.970 & 0.026 & 1.000 & 0.999 & 1.000\\
+ & DC-Liu & 0.027 & 0.869 & 0.774 & 0.964 & 0.010 & 0.999 & 0.997 & 1.000\\
+ & DC-DS & 0.196 & 0.710 & 0.546 & 0.874 & 0.188 & 0.985 & 0.970 & 0.999\\
+ & Marg-GT & 0.485 & 0.945 & 0.903 & 0.987 & 0.700 & 1.000 & 1.000 & 1.000\\
+ & PostLasso-GT & 0.665 & 0.112 & 0.194 & 0.029 & 0.667 & 0.429 & 0.781 & 0.078\\
+\addlinespace
+S6 (module) & DC-BH & 0.001 & --- & --- & --- & 0.007 & --- & --- & ---\\
+ & DC-Liu & 0.002 & --- & --- & --- & 0.008 & --- & --- & ---\\
+ & DC-DS & 0.014 & --- & --- & --- & 0.026 & --- & --- & ---\\
+ & Marg-GT & 0.369 & --- & --- & --- & 0.869 & --- & --- & ---\\
+ & PostLasso-GT & 0.372 & --- & --- & --- & 0.253 & --- & --- & ---\\
+\bottomrule
+\end{tabular}
+\end{table}

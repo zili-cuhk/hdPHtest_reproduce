@@ -1,0 +1,22 @@
+\begin{table}[tbp]
+\centering
+\caption{FDR and power of the post-selection procedure when the PH lasso uses the tuning parameter $\lambda$ of Step~1 instead of cross-validation, at the target FDR $q=0.1$. The notation is the same as in Table~\ref{M-tab:t1ident} in the main paper. Under S0 and S6, the power is not defined, which is indicated by a dash.}
+\label{tab:t1plfix}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{ll cccc cccc cccc}
+\toprule
+& & \multicolumn{4}{c}{$p=200$, lighter censoring} & \multicolumn{4}{c}{$p=200$, heavier censoring} & \multicolumn{4}{c}{$p=1000$}\\ \cmidrule(lr){3-6}\cmidrule(lr){7-10}\cmidrule(lr){11-14}
+& & \multicolumn{2}{c}{$n=400$} & \multicolumn{2}{c}{$n=800$} & \multicolumn{2}{c}{$n=400$} & \multicolumn{2}{c}{$n=800$} & \multicolumn{2}{c}{$n=400$} & \multicolumn{2}{c}{$n=800$}\\ \cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}\cmidrule(lr){11-12}\cmidrule(lr){13-14}
+Scenario & Method & FDR & Power & FDR & Power & FDR & Power & FDR & Power & FDR & Power & FDR & Power\\
+\midrule
+S0 (null) & PostLasso-GT & 0.103 & --- & 0.115 & --- & 0.119 & --- & 0.117 & --- & 0.132 & --- & 0.122 & ---\\
+S1 & PostLasso-GT & 0.555 & 0.579 & 0.573 & 0.923 & 0.497 & 0.413 & 0.609 & 0.587 & 0.496 & 0.448 & 0.584 & 0.835\\
+S2 ($\rho=0.8$) & PostLasso-GT & 0.723 & 0.425 & 0.694 & 0.547 & 0.708 & 0.445 & 0.716 & 0.494 & --- & --- & --- & ---\\
+S3 (dense) & PostLasso-GT & 0.154 & 0.013 & 0.215 & 0.046 & 0.082 & 0.009 & 0.133 & 0.024 & --- & --- & --- & ---\\
+S4 (step) & PostLasso-GT & 0.441 & 0.420 & 0.505 & 0.882 & 0.364 & 0.152 & 0.450 & 0.579 & --- & --- & --- & ---\\
+S5 (blind spot) & PostLasso-GT & 0.786 & 0.184 & 0.730 & 0.416 & 0.749 & 0.071 & 0.831 & 0.210 & 0.670 & 0.105 & 0.765 & 0.323\\
+S6 (module) & PostLasso-GT & 0.141 & --- & 0.116 & --- & 0.145 & --- & 0.118 & --- & 0.128 & --- & 0.132 & ---\\
+\bottomrule
+\end{tabular}
+\end{table}

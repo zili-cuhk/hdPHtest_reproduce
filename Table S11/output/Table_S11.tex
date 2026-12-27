@@ -1,0 +1,28 @@
+\begin{table}[tbp]
+\centering
+\caption{Designs with strong correlation, with $p=200$, the lighter censoring, and 200 data sets each. The table gives the rejection rate of the max test and the FDR and power, at the target FDR $q=0.1$, of DC-Liu with the statistics $z_j$ of Step~3, of DC-Liu, and of DC-BH. Four covariates have $\gamma_j=0.5$. These are covariates 1, 5, 10, and 15 in the first design, as in S1 and S2, and the covariates in braces in the designs with blocks. The Monte Carlo standard error of the FDR of DC-Liu is at most 0.020.}
+\label{tab:t1idstrong}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lr c cc cc cc}
+\toprule
+& & & \multicolumn{2}{c}{DC-Liu, $z_j$} & \multicolumn{2}{c}{DC-Liu, $\tilde z_j$} & \multicolumn{2}{c}{DC-BH, $\tilde z_j$}\\ \cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Design & $n$ & DC-max & FDR & Power & FDR & Power & FDR & Power\\
+\midrule
+$\Sigma_{jk}=0.9^{|j-k|}$ & 400 & 0.805 & 0.094 & 0.264 & 0.199 & 0.574 & 0.216 & 0.603\\
+ & 800 & 0.975 & 0.069 & 0.585 & 0.149 & 0.866 & 0.179 & 0.884\\
+\addlinespace
+Blocks of 10, correlation 0.9; $\{1,11,41,51\}$ & 400 & 0.735 & 0.108 & 0.210 & 0.173 & 0.338 & 0.183 & 0.347\\
+ & 800 & 0.915 & 0.037 & 0.494 & 0.073 & 0.709 & 0.094 & 0.734\\
+\addlinespace
+Blocks of 10, correlation 0.7; $\{1,11,41,51\}$ & 400 & 0.905 & 0.065 & 0.589 & 0.041 & 0.720 & 0.059 & 0.750\\
+ & 800 & 1.000 & 0.058 & 0.946 & 0.029 & 0.985 & 0.042 & 0.993\\
+\addlinespace
+Blocks of 10, correlation 0.7; $\{1,2,41,42\}$ & 400 & 0.965 & 0.063 & 0.681 & 0.047 & 0.844 & 0.068 & 0.863\\
+ & 800 & 1.000 & 0.067 & 0.959 & 0.031 & 0.993 & 0.056 & 0.994\\
+\addlinespace
+Blocks of 20, correlation 0.5; $\{1,2,81,82\}$ & 400 & 0.985 & 0.079 & 0.846 & 0.034 & 0.919 & 0.052 & 0.936\\
+ & 800 & 1.000 & 0.076 & 0.993 & 0.024 & 1.000 & 0.051 & 1.000\\
+\bottomrule
+\end{tabular}
+\end{table}

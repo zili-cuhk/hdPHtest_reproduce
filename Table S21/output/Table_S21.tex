@@ -1,0 +1,20 @@
+\begin{table}[tbp]
+\centering
+\caption{METABRIC cohort with $n=1792$ patients and 597 deaths from breast cancer. The table gives the results by the number of genes, taken in the order of their variance, that are included in addition to the five clinical variables. The one-step estimate (Est.) and $\tilde z_j$ are defined as in Table~\ref{tab:S:mds}. The last column gives the three largest values of $|z_j|$.}
+\label{tab:S:metgenes}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{r cc ccc l}
+\toprule
+& \multicolumn{2}{c}{$p$-value} & \multicolumn{3}{c}{ER status}\\ \cmidrule(lr){2-3}\cmidrule(lr){4-6}
+Genes & Max & Sum & $z_j$ & Est.\ (SE) & $\tilde z_j$ & Largest statistics ($z_j$)\\
+\midrule
+5 & $<0.001$ & $7.2\times10^{-10}$ & $4.79$ & $0.27$ (0.06) & $6.56$ & ER ($4.79$), \emph{PIP} ($3.41$), \emph{TFF1} ($1.86$)\\
+50 & 0.170 & 0.453 & $0.48$ & $0.03$ (0.07) & $1.40$ & \emph{GFRA1} ($2.93$), \emph{PIP} ($2.87$), \emph{ESR1} ($2.60$)\\
+100 & 0.241 & 0.845 & $0.46$ & $0.03$ (0.06) & $1.49$ & \emph{GFRA1} ($2.91$), \emph{PIP} ($2.50$), \emph{ESR1} ($2.32$)\\
+200 & 0.781 & 0.778 & $0.50$ & $0.03$ (0.06) & $1.48$ & \emph{MSMB} ($2.46$), \emph{IGKC} ($2.43$), \emph{SERPINA5} ($2.41$)\\
+500 & 0.715 & 0.980 & $0.26$ & $0.02$ (0.07) & $1.50$ & \emph{ZNF385B} ($2.80$), \emph{CDCA7} ($-2.57$), \emph{SERPINB5} ($-2.53$)\\
+1000 & 0.195 & 1.000 & $0.07$ & $0.00$ (0.06) & $1.43$ & \emph{CCDC9B} ($-3.57$), \emph{SYNPO2L} ($3.29$), \emph{STOM} ($-2.62$)\\
+\bottomrule
+\end{tabular}
+\end{table}
