@@ -46,7 +46,7 @@ The times are approximate and refer to the complete computation with four cores.
 
 | Folder | Content | Data | Time |
 |---|---|---|---|
-| `Figure 1` | The two pitfalls | simulated | 1 min |
+| `Figure 1` | Limitations of marginal and post-selection checks | simulated | 1 min |
 | `Figure 2` | Myelodysplastic syndromes | MDS | 1 min |
 | `Table 1` | Global tests, rejection rates | simulated | 3 h |
 | `Table 2` | Identification, S0, S1, S5, S6 | simulated | 2 h* |
@@ -55,7 +55,7 @@ The times are approximate and refer to the complete computation with four cores.
 | `Table S2` | Calibration of the statistics | simulated | 3 h |
 | `Table S3` | Identification, heavier censoring | simulated | 4 h |
 | `Table S4` | Identification, p = 1000 | simulated | 35 h |
-| `Table S5` | Procedures without the gate | simulated | 5 h |
+| `Table S5` | Procedures without the preliminary max test | simulated | 5 h |
 | `Table S6` | Post-selection with the tuning parameter of Step 1 | simulated | 4 h |
 | `Table S7` | DL-Wald on the same data sets | simulated | cluster |
 | `Table S8` | Second moments of the statistics | simulated | cluster |

@@ -42,11 +42,11 @@ both <- function(s, lam) {
   pm <- mean(apply(abs(matrix(rnorm(500 * s$D), 500, s$D) %*% R) / sqrt(s$n), 1, max) >= max(abs(o$z))); G2 <- (sum(crossprod(R)^2) - sum(rowSums(R^2)^2)) / s$n^2
   list(z0 = o$z, pmax = pm, psum = pnorm((sum(o$z^2) - p) / sqrt(2 * G2), lower.tail = FALSE), z = fs_stats(s, fs_lasso(s, 0.7 * lam), 3 * lam))
 }
-## FDP and power of DC-Liu with the statistics of Step 3 (old) and Step 4b (new), and of DC-BH with those of Step 4b, with (BH) and without the gate (BHn)
+## FDP and power of DC-Liu with the statistics of Step 3 (old) and Step 4b (new), and of DC-BH with those of Step 4b, with (BH) and without the preliminary max test (BHn)
 evaluate <- function(b, tr) { g <- b$pmax <= 0.05; f <- function(s, gate = TRUE) { if (gate && !g) s <- integer(0); c(fdp(s, tr), pow(s, tr)) }
   o <- c(gate = g * 1, f(LIU(b$z0)), f(LIU(b$z)), f(BH(b$z)), f(BH(b$z), FALSE)); names(o)[-1] <- paste(rep(c("old", "new", "BH", "BHn"), each = 2), c("FDR", "power"), sep = "_"); o }
 se <- function(x) sd(x) / sqrt(length(x))
-## averages over the data sets of each setting, with the Monte Carlo standard error of the FDR of DC-Liu and of BH without the gate
+## averages over the data sets of each setting, with the Monte Carlo standard error of the FDR of DC-Liu and of BH without the preliminary max test
 means <- function(x, info) do.call(rbind, lapply(seq_len(nrow(info)), function(k) {
   a <- x[x$setting == k, ]; if (!nrow(a)) return(NULL); v <- setdiff(names(a), c("setting", "rep"))
   o <- data.frame(info[k, , drop = FALSE], R = nrow(a), t(colMeans(a[v])), row.names = NULL, check.names = FALSE)

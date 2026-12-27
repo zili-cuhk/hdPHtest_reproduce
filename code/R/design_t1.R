@@ -8,7 +8,7 @@
 ##   S2: as S1 with rho = 0.8.     S3: 40 weak violations, gamma = 0.12 on X1, X6, ..., X196.
 ##   S4: as S1 with a step-shaped effect (working g(t) = log t misspecified).
 ##   S5: as S1, but X10 and X15 cross at 0.57 t_c (their PH projections are about zero).
-##   S6: joint PH; a module of 20 weak prognostic effects beta = 0.3 on X1-X20 (same sign).
+##   S6: joint PH; a group of 20 weak prognostic effects beta = 0.3 on X1-X20 (same sign).
 t1_scenario <- function(scen, p) {
   beta <- numeric(p); gamma1 <- numeric(p); gamma2 <- numeric(p)
   rho <- 0.5; shape <- "log"; kappa <- 0.57

@@ -1,4 +1,4 @@
-"""Figure 1 of the paper (the two pitfalls): panel (a) from the formula of Section 3, panel (b) from results/t1_fig1_proj.csv.
+"""Figure 1 of the paper (limitations of marginal and post-selection checks): panel (a) from the formula of Section 3, panel (b) from results/t1_fig1_proj.csv.
 
 Usage:  python3 make.py               results/      ->  output/        (the figure of the paper)
         python3 make.py results_new   results_new/  ->  output_new/    (after run.R)
@@ -28,7 +28,7 @@ t = np.linspace(0, 3, 301); L = t ** 1.5; bj = .6
 for v, col, ls in ((.25, BLUE, "-"), (.5, RED, (0, (5, 1.6))), (1, GREEN, (0, (1.6, 1.4)))):
     r = 1 / v; a.plot(t, bj + np.log((r + L) / (r + L * np.exp(bj))), color=col, lw=1.5, ls=ls, label=rf"$\mathrm{{var}}(\omega)={v:g}$")
 a.axhline(bj, color="#666666", lw=.8, ls=(0, (4, 3))); a.text(3, bj + .013, "joint log hazard ratio", ha="right", va="bottom", fontsize=7.2, color="#444444")
-a.set_xlim(-.1, 3.1); a.set_ylim(0, .68); a.set_xlabel(r"time $t$"); a.set_ylabel("marginal log hazard ratio"); a.set_title("(a) Marginal drift under joint PH", loc="left")
+a.set_xlim(-.1, 3.1); a.set_ylim(0, .68); a.set_xlabel(r"time $t$"); a.set_ylabel("marginal log hazard ratio"); a.set_title("(a) Marginal effect under joint PH", loc="left")
 a.legend(frameon=False, loc="lower left", fontsize=7.5, handlelength=2.4, labelspacing=.3, borderaxespad=.2)
 
 ## (b) PH projection of a crossing effect, average over covariates 10 and 15

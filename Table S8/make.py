@@ -20,7 +20,7 @@ def write(name, text):
 
 DASH = "---"
 SCEN = {"S0": "S0 (null)", "S1": "S1", "S2": r"S2 ($\rho=0.8$)", "S3": "S3 (dense)",
-        "S4": "S4 (step)", "S5": "S5 (blind spot)", "S6": "S6 (module)"}
+        "S4": "S4 (step)", "S5": "S5 (zero proj.)", "S6": "S6 (prognostic)"}
 NULL = {"S0", "S6"}
 C = pd.read_csv(os.path.join(RES, "t1_dlw_calib.csv"))
 SC = ["S0", "S1", "S2", "S3", "S4", "S5", "S6"]

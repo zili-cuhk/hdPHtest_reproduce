@@ -23,7 +23,7 @@ S = pd.read_csv(os.path.join(RES, "t1_summary.csv"))
 DLW = "DLWm_BH_FDR" in S.columns and S["DLWm_BH_FDR"].notna().any()
 DASH = "---"
 SCEN = {"S0": "S0 (null)", "S1": "S1", "S2": r"S2 ($\rho=0.8$)", "S3": "S3 (dense)",
-        "S4": "S4 (step)", "S5": "S5 (blind spot)", "S6": "S6 (module)"}
+        "S4": "S4 (step)", "S5": "S5 (zero proj.)", "S6": "S6 (prognostic)"}
 NULL = {"S0", "S6"}
 NOPC = {"S3"}                       # no prognostic/crossing split in S3
 METH = [("DC-BH", "DC_BHg"), ("DC-Liu", "DC_Liug"), ("DC-DS", "DC_DSg"),

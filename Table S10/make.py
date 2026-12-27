@@ -21,7 +21,7 @@ def write(name, text):
 
 DASH = "---"
 SCEN = {"S0": "S0 (null)", "S1": "S1", "S2": r"S2 ($\rho=0.8$)", "S3": "S3 (dense)",
-        "S4": "S4 (step)", "S5": "S5 (blind spot)", "S6": "S6 (module)"}
+        "S4": "S4 (step)", "S5": "S5 (zero proj.)", "S6": "S6 (prognostic)"}
 NULL = {"S0", "S6"}
 
 
@@ -43,8 +43,8 @@ for i, c in enumerate(("low", "high")):
                 cells += [f(q[k + "_FDR"]), DASH if sc in NULL else f(q[k + "_power"])]
             body.append(" & ".join([SCEN[sc] if n == 400 else "", str(n)] + cells) + r"\\")
 lines = [r"\begin{table}[tbp]", r"\centering",
-         r"\caption{Check of Step 4b on 500 new data sets of each setting with $p=200$: FDR and power at target FDR $q=0.1$. DC-Liu with the statistics $z_j$ of Step 3 and with the statistics $\check z_j$ of Step 4b, DC-BH with $\check z_j$, and the Benjamini--Hochberg procedure applied to $\check z_j$ without the gate. The Monte Carlo standard error of the FDR of DC-Liu with $\check z_j$ is at most @SE@.}".replace("@SE@", f"{N.new_se.max():.3f}"),
+         r"\caption{Check of Step 4b on 500 new data sets of each setting with $p=200$: FDR and power at target FDR $q=0.1$. DC-Liu with the statistics $z_j$ of Step 3 and with the statistics $\check z_j$ of Step 4b, DC-BH with $\check z_j$, and the Benjamini--Hochberg procedure applied to $\check z_j$ without the preliminary max test. The Monte Carlo standard error of the FDR of DC-Liu with $\check z_j$ is at most @SE@.}".replace("@SE@", f"{N.new_se.max():.3f}"),
          r"\label{tab:t1idnew}", r"\footnotesize", r"\begin{tabular}{lr cc cc cc cc}", r"\toprule",
-         r"& & \multicolumn{2}{c}{DC-Liu, $z_j$} & \multicolumn{2}{c}{DC-Liu, $\check z_j$} & \multicolumn{2}{c}{DC-BH, $\check z_j$} & \multicolumn{2}{c}{BH, $\check z_j$, no gate}\\ \cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}",
+         r"& & \multicolumn{2}{c}{DC-Liu, $z_j$} & \multicolumn{2}{c}{DC-Liu, $\check z_j$} & \multicolumn{2}{c}{DC-BH, $\check z_j$} & \multicolumn{2}{c}{BH, $\check z_j$}\\ \cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}",
          r"Scenario & $n$ & FDR & Power & FDR & Power & FDR & Power & FDR & Power\\", r"\midrule"] + body + [r"\bottomrule", r"\end{tabular}", r"\end{table}", ""]
 write("tab_t1_idnew.tex", "\n".join(lines))

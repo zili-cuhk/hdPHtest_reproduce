@@ -1,4 +1,4 @@
-## Table S5 of the paper: procedures without the gate
+## Table S5 of the paper: procedures without the preliminary max test
 ## Recomputes the numbers of the table from simulated data; see code/R/common.R for the arguments.
 ##   Rscript run.R cores=4            all data sets (about 5 hours)
 ##   Rscript run.R cores=4 sets=5     the first five data sets of every setting, compared with the stored results

@@ -1,6 +1,6 @@
 \begin{table}[tbp]
 \centering
-\caption{Identification of non-PH covariates at the target FDR $q=0.1$ with $p=200$ and the lighter censoring. The FDR is the average false discovery proportion. Under S0 and S6, every discovery is false, and the FDR is the probability of at least one discovery. Power is the average proportion of non-PH covariates that are selected. The columns Prog.\ and Cross.\ give the power for covariates 1 and 5 ($\beta_j\ne0$) and for covariates 10 and 15 ($\beta_j=0$, crossing effects), respectively. DC-BH, DC-Liu, and DC-DS are gated by the max test. Full-GT consists of Grambsch--Therneau tests in the Cox model with all 200 covariates. $^\dagger$DL-Wald was run on the first 200 data sets of each scenario. Table~\ref{S-tab:t1dlw} in the Supplementary Material compares it with DC-BH and DC-Liu on the same data sets.}
+\caption{Identification of non-PH covariates at the target FDR $q=0.1$ with $p=200$ and the lighter censoring. The FDR is the average false discovery proportion. Under S0 and S6, every discovery is false, and the FDR is the probability of at least one discovery. Power is the average proportion of non-PH covariates that are selected. The columns Prog.\ and Cross.\ give the power for covariates 1 and 5 ($\beta_j\ne0$) and for covariates 10 and 15 ($\beta_j=0$, crossing effects), respectively. DC-BH, DC-Liu, and DC-DS use the max test as a preliminary test. Full-GT consists of Grambsch--Therneau tests in the Cox model with all 200 covariates. $^\dagger$DL-Wald was run on the first 200 data sets of each scenario. Table~\ref{S-tab:t1dlw} in the Supplementary Material compares it with DC-BH and DC-Liu on the same data sets.}
 \label{tab:t1ident}
 \small
 \setlength{\tabcolsep}{4pt}
@@ -25,7 +25,7 @@ S1 & DC-BH & 0.056 & 0.963 & 0.947 & 0.979 & 0.046 & 1.000 & 1.000 & 1.000\\
  & Full-GT & 0.766 & 0.835 & 0.918 & 0.751 & 0.702 & 0.999 & 1.000 & 0.997\\
  & DL-Wald$^\dagger$ & 0.024 & 0.945 & 0.930 & 0.960 & 0.029 & 1.000 & 1.000 & 1.000\\
 \addlinespace
-S5 (blind spot) & DC-BH & 0.062 & 0.974 & 0.948 & 0.999 & 0.047 & 1.000 & 1.000 & 1.000\\
+S5 (zero proj.) & DC-BH & 0.062 & 0.974 & 0.948 & 0.999 & 0.047 & 1.000 & 1.000 & 1.000\\
  & DC-Liu & 0.031 & 0.965 & 0.930 & 0.999 & 0.023 & 1.000 & 1.000 & 1.000\\
  & DC-DS & 0.184 & 0.859 & 0.772 & 0.945 & 0.168 & 0.998 & 0.996 & 1.000\\
  & Marg-GT & 0.611 & 0.986 & 0.974 & 0.998 & 0.734 & 1.000 & 1.000 & 1.000\\
@@ -33,7 +33,7 @@ S5 (blind spot) & DC-BH & 0.062 & 0.974 & 0.948 & 0.999 & 0.047 & 1.000 & 1.000 
  & Full-GT & 0.761 & 0.925 & 0.884 & 0.967 & 0.738 & 1.000 & 1.000 & 1.000\\
  & DL-Wald$^\dagger$ & 0.029 & 0.958 & 0.917 & 0.998 & 0.032 & 1.000 & 1.000 & 1.000\\
 \addlinespace
-S6 (module) & DC-BH & 0.009 & --- & --- & --- & 0.007 & --- & --- & ---\\
+S6 (prognostic) & DC-BH & 0.009 & --- & --- & --- & 0.007 & --- & --- & ---\\
  & DC-Liu & 0.021 & --- & --- & --- & 0.010 & --- & --- & ---\\
  & DC-DS & 0.029 & --- & --- & --- & 0.030 & --- & --- & ---\\
  & Marg-GT & 0.662 & --- & --- & --- & 0.982 & --- & --- & ---\\
